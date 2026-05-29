@@ -6,3 +6,4 @@
 - [ ] Validar email inválido
 - [ ] Validar logout
 - [ ] Validar redirección al dashboard
+- [ ] Validar sesión expirada
